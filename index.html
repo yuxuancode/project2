@@ -8,6 +8,45 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<header>
+    <nav class="navbar navbar-expand-md border-bottom px-3 py-2" aria-label="Primary navigation">
+      <div class="container-xl">
+        <a class="navbar-brand fw-bold" href="index.html">YX.Design</a>
+
+        <div class="d-flex align-items-center gap-2 order-md-3">
+          <button id="theme-toggle-btn" type="button" class="btn btn-outline-secondary btn-sm" aria-pressed="false">
+            Light mode
+          </button>
+          <span id="saved-count-badge" class="badge text-bg-secondary py-2 px-2" aria-live="polite">
+            Saved: 0
+          </span>
+          <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#navDrawer" aria-controls="navDrawer" aria-label="Toggle navigation menu">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="navDrawer" aria-labelledby="navDrawerLabel">
+          <div class="offcanvas-header border-bottom">
+            <h2 class="offcanvas-title h5" id="navDrawerLabel">Menu</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close navigation menu"></button>
+          </div>
+          <div class="offcanvas-body">
+            <ul class="navbar-nav ms-auto me-md-3 gap-md-2">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="detail.html">Case Study</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html">Contact</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
 
   <script src="js/bootstrap.bundle.min.js"></script>
 </body>
