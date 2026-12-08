@@ -1,16 +1,122 @@
-// STEP 1 (Part C): Campus Cafe items.
-// Make an array called items with 8 or more objects.
-// Each object has: id, title, category, price (a number).
-// Use the categories exactly as written on the buttons: Drinks, Snacks, Meals.
-// At least one item must have a price of 0.
-const items = [
-  { id: 1, title: "Tap Water", category: "Drinks", price: 0 },
-  { id: 2, title: "Black Coffee", category: "Drinks", price: 3 },
-  { id: 3, title: "Iced Tea", category: "Drinks", price: 4 },
-  { id: 4, title: "Plain Bagel", category: "Snacks", price: 2 },
-  { id: 5, title: "Chocolate Muffin", category: "Snacks", price: 3 },
-  { id: 6, title: "Cheese Sandwich", category: "Meals", price: 6 },
-  { id: 7, title: "Chicken Wrap", category: "Meals", price: 8 },
-  { id: 8, title: "Veggie Salad", category: "Meals", price: 7 }
+const PROJECTS_DATA = [
+  {
+    id: "portfolio-system",
+    title: "Personal Portfolio Website",
+    category: "Web Systems",
+    description: "A responsive multi-page portfolio built with semantic HTML5, CSS Grid, and custom design tokens.",
+    fullDetails: "Designed and engineered a modular portfolio hub featuring high-contrast dark surfaces, fluid typography with clamp(), and zero-dependency responsive layouts tested across 390px, 768px, and 1440px viewports.",
+    image: "images/project-1.jpg",
+    alt: "Minimalist dark-mode portfolio interface layout on desktop screen",
+    tools: "HTML5, CSS Grid, Flexbox, Figma",
+    year: "Fall 2026",
+    metrics: [
+      { label: "Accessibility", value: "100%" },
+      { label: "Breakpoints", value: "3 Tiers" }
+    ]
+  },
+  {
+    id: "portfolio-system",
+    title: "Personal Portfolio Website",
+    category: "Web Systems",
+    description: "A responsive multi-page portfolio built with semantic HTML5, CSS Grid, and custom design tokens.",
+    fullDetails: "Designed and engineered a modular portfolio hub featuring high-contrast dark surfaces, fluid typography with clamp(), and zero-dependency responsive layouts tested across 390px, 768px, and 1440px viewports.",
+    image: "images/project-1.jpg",
+    alt: "Minimalist dark-mode portfolio interface layout on desktop screen",
+    tools: "HTML5, CSS Grid, Flexbox, Figma",
+    year: "Fall 2026",
+    metrics: [
+      { label: "Accessibility", value: "100%" },
+      { label: "Breakpoints", value: "3 Tiers" }
+    ]
+  },
+  {
+    id: "portfolio-system",
+    title: "Personal Portfolio Website",
+    category: "Web Systems",
+    description: "A responsive multi-page portfolio built with semantic HTML5, CSS Grid, and custom design tokens.",
+    fullDetails: "Designed and engineered a modular portfolio hub featuring high-contrast dark surfaces, fluid typography with clamp(), and zero-dependency responsive layouts tested across 390px, 768px, and 1440px viewports.",
+    image: "images/project-1.jpg",
+    alt: "Minimalist dark-mode portfolio interface layout on desktop screen",
+    tools: "HTML5, CSS Grid, Flexbox, Figma",
+    year: "Fall 2026",
+    metrics: [
+      { label: "Accessibility", value: "100%" },
+      { label: "Breakpoints", value: "3 Tiers" }
+    ]
+  },
+    {
+    id: "portfolio-system",
+    title: "Personal Portfolio Website",
+    category: "Web Systems",
+    description: "A responsive multi-page portfolio built with semantic HTML5, CSS Grid, and custom design tokens.",
+    fullDetails: "Designed and engineered a modular portfolio hub featuring high-contrast dark surfaces, fluid typography with clamp(), and zero-dependency responsive layouts tested across 390px, 768px, and 1440px viewports.",
+    image: "images/project-1.jpg",
+    alt: "Minimalist dark-mode portfolio interface layout on desktop screen",
+    tools: "HTML5, CSS Grid, Flexbox, Figma",
+    year: "Fall 2026",
+    metrics: [
+      { label: "Accessibility", value: "100%" },
+      { label: "Breakpoints", value: "3 Tiers" }
+    ]
+  },
+    {
+    id: "portfolio-system",
+    title: "Personal Portfolio Website",
+    category: "Web Systems",
+    description: "A responsive multi-page portfolio built with semantic HTML5, CSS Grid, and custom design tokens.",
+    fullDetails: "Designed and engineered a modular portfolio hub featuring high-contrast dark surfaces, fluid typography with clamp(), and zero-dependency responsive layouts tested across 390px, 768px, and 1440px viewports.",
+    image: "images/project-1.jpg",
+    alt: "Minimalist dark-mode portfolio interface layout on desktop screen",
+    tools: "HTML5, CSS Grid, Flexbox, Figma",
+    year: "Fall 2026",
+    metrics: [
+      { label: "Accessibility", value: "100%" },
+      { label: "Breakpoints", value: "3 Tiers" }
+    ]
+  },
+    {
+    id: "portfolio-system",
+    title: "Personal Portfolio Website",
+    category: "Web Systems",
+    description: "A responsive multi-page portfolio built with semantic HTML5, CSS Grid, and custom design tokens.",
+    fullDetails: "Designed and engineered a modular portfolio hub featuring high-contrast dark surfaces, fluid typography with clamp(), and zero-dependency responsive layouts tested across 390px, 768px, and 1440px viewports.",
+    image: "images/project-1.jpg",
+    alt: "Minimalist dark-mode portfolio interface layout on desktop screen",
+    tools: "HTML5, CSS Grid, Flexbox, Figma",
+    year: "Fall 2026",
+    metrics: [
+      { label: "Accessibility", value: "100%" },
+      { label: "Breakpoints", value: "3 Tiers" }
+    ]
+  },
+    {
+    id: "portfolio-system",
+    title: "Personal Portfolio Website",
+    category: "Web Systems",
+    description: "A responsive multi-page portfolio built with semantic HTML5, CSS Grid, and custom design tokens.",
+    fullDetails: "Designed and engineered a modular portfolio hub featuring high-contrast dark surfaces, fluid typography with clamp(), and zero-dependency responsive layouts tested across 390px, 768px, and 1440px viewports.",
+    image: "images/project-1.jpg",
+    alt: "Minimalist dark-mode portfolio interface layout on desktop screen",
+    tools: "HTML5, CSS Grid, Flexbox, Figma",
+    year: "Fall 2026",
+    metrics: [
+      { label: "Accessibility", value: "100%" },
+      { label: "Breakpoints", value: "3 Tiers" }
+    ]
+  },
+  {
+    id: "portfolio-system",
+    title: "Personal Portfolio Website",
+    category: "Web Systems",
+    description: "A responsive multi-page portfolio built with semantic HTML5, CSS Grid, and custom design tokens.",
+    fullDetails: "Designed and engineered a modular portfolio hub featuring high-contrast dark surfaces, fluid typography with clamp(), and zero-dependency responsive layouts tested across 390px, 768px, and 1440px viewports.",
+    image: "images/project-1.jpg",
+    alt: "Minimalist dark-mode portfolio interface layout on desktop screen",
+    tools: "HTML5, CSS Grid, Flexbox, Figma",
+    year: "Fall 2026",
+    metrics: [
+      { label: "Accessibility", value: "100%" },
+      { label: "Breakpoints", value: "3 Tiers" }
+    ]
+  }, 
 ];
-
