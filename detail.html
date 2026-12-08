@@ -14,25 +14,25 @@
       <div class="container-xl">
         <a class="navbar-brand fw-bold" href="index.html">YX.Design</a>
 
-        <div class="d-flex align-items-center gap-2 order-md-3">
-          <button id="theme-toggle-btn" type="button" class="btn btn-outline-secondary btn-sm" aria-pressed="false">
+        <div class="d-flex align-items-center gap-2 md:order-3">
+          <button id="theme-toggle-btn" type="button" class="btn btn-outline theme-secondary btn-sm" aria-pressed="false">
             Light mode
           </button>
-          <span id="saved-count-badge" class="badge text-bg-secondary py-2 px-2" aria-live="polite">
+          <span id="saved-count-badge" class="badge theme-secondary py-2 px-2" aria-live="polite">
             Saved: 0
           </span>
-          <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#navDrawer" aria-controls="navDrawer" aria-label="Toggle navigation menu">
+          <button class="navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navDrawer" aria-controls="navDrawer" aria-label="Toggle navigation menu">
             <span class="navbar-toggler-icon"></span>
           </button>
         </div>
 
-        <div class="offcanvas offcanvas-end" tabindex="-1" id="navDrawer" aria-labelledby="navDrawerLabel">
-          <div class="offcanvas-header border-bottom">
-            <h2 class="offcanvas-title h5" id="navDrawerLabel">Menu</h2>
-            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close navigation menu"></button>
+        <dialog class="drawer drawer-end" id="navDrawer" aria-labelledby="navDrawerLabel">
+          <div class="drawer-header border-bottom">
+            <h2 class="drawer-title h5" id="navDrawerLabel">Menu</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close navigation menu"></button>
           </div>
-          <div class="offcanvas-body">
-            <ul class="navbar-nav ms-auto me-md-3 gap-md-2">
+          <div class="drawer-body">
+            <ul class="navbar-nav ms-auto md:me-3 md:gap-2">
               <li class="nav-item">
                 <a class="nav-link" href="index.html">Home</a>
               </li>
@@ -44,10 +44,111 @@
               </li>
             </ul>
           </div>
-        </div>
+        </dialog>
       </div>
     </nav>
   </header>
+
+  <main class="container-xl py-4">
+    <section class="border-bottom pb-4 mb-4">
+      <h1 id="detail-title" class="display-6 fw-bold mb-2">Personal Portfolio Website</h1>
+      <p id="detail-lead" class="lead text-muted-custom mb-0">Project overview summary statement detailing the core objectives.</p>
+    </section>
+
+    <div class="row g-4">
+      <article class="col-12 md:col-8">
+        <section class="mb-4">
+          <h2 class="h4 mb-2">Project Challenge &amp; Solution</h2>
+          <p class="text-muted-custom">The existing system had slow performance, and inconsistent UI elements.</p>
+          <p id="detail-extra-text" class="text-muted-custom d-none">Designed and engineered a modular portfolio hub featuring high-contrast dark surfaces.</p>
+          <button id="read-more-btn" type="button" class="btn btn-outline theme-secondary btn-sm" aria-expanded="false">
+            Read more
+          </button>
+        </section>
+
+        <section class="mb-4">
+          <h2 class="h4 mb-3">Visual Preview</h2>
+          <img id="detail-image" src="images/project-1.jpg" alt="Minimalist dark-mode portfolio interface layout on desktop screen" class="img-fluid rounded border w-100" style="aspect-ratio: 16/9; object-fit: cover;">
+        </section>
+
+        <section aria-labelledby="faq-heading">
+          <h2 id="faq-heading" class="h4 mb-3">Results, Deliverables &amp; FAQ</h2>
+          <div class="accordion" id="projectAccordion">
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                  Results &amp; Key Outcomes
+                </button>
+              </h3>
+              <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#projectAccordion">
+                <div class="accordion-body text-muted-custom small">
+                  Combined reusable components into one system.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                  Responsive Breakpoint Strategy
+                </button>
+              </h3>
+              <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#projectAccordion">
+                <div class="accordion-body text-muted-custom small">
+                  Tested across 390px mobile drawers, 768px tablet splits.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                  Accessibility &amp; Semantic Markup
+                </button>
+              </h3>
+              <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#projectAccordion">
+                <div class="accordion-body text-muted-custom small">
+                  Uses semantic HTML5 landmarks, unique IDs, descriptive image alt text.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </article>
+
+      <aside class="col-12 md:col-4">
+        <div class="surface-card p-4">
+          <h2 class="h5 mb-3">Project Metadata</h2>
+          <div class="mb-3">
+            <h3 class="h6 text-uppercase text-muted-custom small mb-1">Date &amp; Category</h3>
+            <p id="detail-meta-date" class="mb-0 small fw-medium">Fall 2026 &bull; UI/UX &amp; Web Systems</p>
+          </div>
+          <div class="mb-3">
+            <h3 class="h6 text-uppercase text-muted-custom small mb-1">Tools Used / Technologies</h3>
+            <p id="detail-meta-tools" class="mb-0 small fw-medium">Figma, HTML5, CSS Grid, Flexbox, Bootstrap 6</p>
+          </div>
+          <div class="mb-3">
+            <h3 class="h6 text-uppercase text-muted-custom small mb-1">Client / Members</h3>
+            <p class="mb-0 small fw-medium">CCT360 &bull; Core Platform Team</p>
+          </div>
+
+          <hr>
+
+          <h3 class="h6 text-uppercase text-muted-custom small mb-2">Key Metrics</h3>
+          <div id="detail-stats-grid" class="detail-stats-grid">
+            <div class="stat-tile">
+              <span class="stat-value">100%</span>
+              <span class="stat-label">Accessibility</span>
+            </div>
+            <div class="stat-tile">
+              <span class="stat-value">3 Tiers</span>
+              <span class="stat-label">Breakpoints</span>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
 
   <footer class="site-footer-custom">
     <p class="mb-0">&copy; 2026 YX.Design &bull; CCT360 Project 2</p>
@@ -58,6 +159,8 @@
     </ul>
   </footer>
 
-  <script src="js/bootstrap.bundle.min.js"></script>
+  <script type="module" src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
