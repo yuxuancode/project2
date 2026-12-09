@@ -9,42 +9,42 @@
 </head>
 <body>
 
-  <header>
-    <nav class="navbar navbar-expand-md border-bottom px-3 py-2" aria-label="Primary navigation">
-      <div class="container-xl">
-        <a class="navbar-brand fw-bold" href="index.html">YX.Design</a>
+<header class="border-bottom">
+    <nav class="navbar navbar-expand-md px-3 py-3" aria-label="Primary navigation">
+      <div class="container-xl w-100 d-flex align-items-center justify-content-between">
+        <a class="navbar-brand fw-bold fs-5 m-0" href="index.html">YX.Design</a>
 
-        <div class="d-flex align-items-center gap-2 md:order-3">
-          <button id="theme-toggle-btn" type="button" class="btn btn-outline theme-secondary btn-sm" aria-pressed="false">
+        <div class="d-flex align-items-center gap-2 md:gap-3 ms-auto">
+          <dialog class="drawer drawer-end" id="navDrawer" aria-labelledby="navDrawerLabel">
+            <div class="drawer-header border-bottom">
+              <h2 class="drawer-title h5" id="navDrawerLabel">Menu</h2>
+              <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close navigation menu"></button>
+            </div>
+            <div class="drawer-body">
+              <ul class="navbar-nav md:align-items-center md:gap-3">
+                <li class="nav-item">
+                  <a class="nav-link" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link active" aria-current="page" href="detail.html">Case Study</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+              </ul>
+            </div>
+          </dialog>
+
+          <button id="theme-toggle-btn" type="button" class="btn btn-outline theme-secondary btn-sm ms-3" aria-pressed="false">
             Light mode
           </button>
           <span id="saved-count-badge" class="badge theme-secondary py-2 px-2" aria-live="polite">
             Saved: 0
           </span>
-          <button class="navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navDrawer" aria-controls="navDrawer" aria-label="Toggle navigation menu">
+          <button class="navbar-toggler bg-transparent border-0 p-1 ms-1" type="button" data-bs-toggle="drawer" data-bs-target="#navDrawer" aria-controls="navDrawer" aria-label="Toggle navigation menu">
             <span class="navbar-toggler-icon"></span>
           </button>
         </div>
-
-        <dialog class="drawer drawer-end" id="navDrawer" aria-labelledby="navDrawerLabel">
-          <div class="drawer-header border-bottom">
-            <h2 class="drawer-title h5" id="navDrawerLabel">Menu</h2>
-            <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close navigation menu"></button>
-          </div>
-          <div class="drawer-body">
-            <ul class="navbar-nav ms-auto md:me-3 md:gap-2">
-              <li class="nav-item">
-                <a class="nav-link" href="index.html">Home</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="detail.html">Case Study</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="contact.html">Contact</a>
-              </li>
-            </ul>
-          </div>
-        </dialog>
       </div>
     </nav>
   </header>

@@ -74,19 +74,19 @@ const PROJECTS_DATA = [
       { label: "Deliverable", value: "Style Guide" }
     ]
   },
-  {
-    id: "accessibility-audit",
-    title: "Homepage Accessibility Audit",
-    category: "UX Research",
-    description: "Quantitative evaluation of WCAG contrast, landmark structure, and ARIA compliance across 20 sites.",
-    fullDetails: "Conducted automated and manual keyboard audits using Google Lighthouse to categorize common structural barriers and propose actionable HTML/CSS remediations.",
+{
+    id: "unity-zombie-fps",
+    title: "Zombie Wave Survival FPS",
+    category: "Game Dev",
+    description: "Wave-based first-person shooter built in Unity 6 featuring enemy spawners, weapon pickups, and HUD tracking.",
+    fullDetails: "Designed and scripted a multi-room indoor arena in Unity 6 with escalating zombie wave spawners, multiple weapon loadouts, health pickups, and a custom C# HUD manager.",
     image: "images/project-6.jpg",
-    alt: "Accessibility audit scorecard and semantic HTML landmark diagram",
-    tools: "Lighthouse, WAVE, HTML5",
+    alt: "Unity 6 editor scene view showing a multi-room indoor arena level with zombie spawners and weapon pickups",
+    tools: "Unity 6, C#, UVCS",
     year: "Summer 2026",
     highlights: [
-      { label: "Role", value: "UX Researcher" },
-      { label: "Deliverable", value: "Audit Report" }
+      { label: "Role", value: "Game Dev" },
+      { label: "Deliverable", value: "Unity" }
     ]
   },
   {
@@ -101,7 +101,7 @@ const PROJECTS_DATA = [
     year: "Fall 2026",
     highlights: [
       { label: "Role", value: "3D Artist" },
-      { label: "Deliverable", value: "Arnold Render" }
+      { label: "Deliverable", value: "Maya Arnold Render" }
     ]
   },
   {
@@ -116,7 +116,7 @@ const PROJECTS_DATA = [
     year: "Summer 2026",
     highlights: [
       { label: "Role", value: "Mod Developer" },
-      { label: "Deliverable", value: "Lua Mod Pack" }
+      { label: "Deliverable", value: "Lua Mod" }
     ]
   }
 ];
